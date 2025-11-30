@@ -1,4 +1,4 @@
-# BAU Chatbot (University Admin Assistant)
+# HermanAI Chatbot (University Admin Assistant)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.95%2B-009688?logo=fastapi)
