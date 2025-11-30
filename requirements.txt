@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+google-genai
+numpy
+scikit-learn
+gcsfs
+pandas
+rich
